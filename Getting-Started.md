@@ -8,13 +8,16 @@
    
    1. Prerequisites
       
-      -[SQLlite]()
-      
-      -[Qt5]()
-      
-      -[pigpio]()
-      
+      -[SQLlite]()      
+      -[Qt5]()   
+      -[pigpio]()  
       -[CMAKE]()
+      -[Zbar]()
+   2. Installing Zbar
+       ```bash
+        sudo apt-get update
+        sudo apt-get install libzbar-dev
+       ```
 
 2. Building
 To checkout the source and create a build directory
