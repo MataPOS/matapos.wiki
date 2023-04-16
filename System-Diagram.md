@@ -24,9 +24,9 @@ sequenceDiagram
 ```
 ### GUI
 
-## Database
+### Database
 
-## Camera
+### Camera
 
 
 ### Load Cell
