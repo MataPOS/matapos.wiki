@@ -22,3 +22,14 @@ sequenceDiagram
     deactivate Loadcell
     deactivate DB 
 ```
+### GUI
+
+## Database
+
+## Camera
+
+
+### Load Cell
+
+
+### Keypad
