@@ -8,11 +8,11 @@
    
    1. Prerequisites
       
-      -[SQLlite]()      
-      -[Qt5]()   
-      -[pigpio]()  
-      -[CMAKE]()
-      -[Zbar]()
+      -[SQLlite](https://github.com/sqlite/sqlite)      
+      -[Qt5](https://www.qt.io/download)   
+      -[pigpio](https://github.com/joan2937/pigpio)  
+      -[CMAKE](https://cmake.org/download/)
+      -[Zbar](https://github.com/mchehab/zbar)
    2. Installing Zbar
        ```bash
         sudo apt-get update
