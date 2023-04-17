@@ -3,6 +3,12 @@
 MataPOS is a project started as part of a school project.
 The goal being to create a low-cost Point-of-Sale system for use in developing countries.
 
+# Division of work:
+Avinash Krishnan - project structure, develop barcodereader, camera and database functionalities.
+Muktansh C. - develop GUI and integrate barcodereader, camera and database functionalities.
+Oluwatobi Abass A - develop GUI
+Abubakar Yusuf - develop keypad library, wiki.
+
 # Getting Started
 
 ---
