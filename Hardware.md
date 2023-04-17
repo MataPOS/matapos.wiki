@@ -31,5 +31,3 @@
 #### Raberry pi Pinout
 
 ![Rasberry pi pinout](Images/pin.png)
-
-### Load cell
