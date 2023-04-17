@@ -7,4 +7,4 @@ The goal being to create a low-cost Point-of-Sale sysytem for use in developing 
 
 1. [Getting Started](https://github.com/MataPOS/matapos/wiki/Getting-Started)
 2. [Hardware](https://github.com/MataPOS/matapos/wiki/Hardware)
-3. [System Diagram](https://github.com/MataPOS/matapos/wiki/System-Diagram)
+3. [System Diagram](https://github.com/MataPOS/matapos/wiki/System)
