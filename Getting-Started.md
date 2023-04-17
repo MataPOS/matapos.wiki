@@ -38,6 +38,5 @@ To checkout the source and create a build directory
    ```bash
    ./app/matapos
    ```
-3. Initial Setup
 
 
