@@ -1,7 +1,7 @@
 # Welcome to the MataPOS wiki!
 
-Matapos is a project started as part of a school project.
-The goal being to create a low-cost Point-of-Sale sysytem for use in developing countries.
+MataPOS is a project started as part of a school project.
+The goal being to create a low-cost Point-of-Sale system for use in developing countries.
 
 ## Contents
 
