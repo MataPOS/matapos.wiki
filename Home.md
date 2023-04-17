@@ -6,5 +6,6 @@ The goal being to create a low-cost Point-of-Sale system for use in developing c
 ## Contents
 
 1. [Getting Started](https://github.com/MataPOS/matapos/wiki/Getting-Started)
-2. [Hardware](https://github.com/MataPOS/matapos/wiki/Hardware)
-3. [System Diagram](https://github.com/MataPOS/matapos/wiki/System)
+2. [System Diagram](https://github.com/MataPOS/matapos/wiki/System)
+3. [Hardware](https://github.com/MataPOS/matapos/wiki/Hardware)
+
