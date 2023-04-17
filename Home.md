@@ -7,7 +7,6 @@ The goal being to create a low-cost Point-of-Sale system for use in developing c
 
 ---
 
-### Contents
 
 1. Installation
    
