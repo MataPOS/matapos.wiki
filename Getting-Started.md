@@ -15,10 +15,32 @@
 
       -[Zbar](https://github.com/mchehab/zbar)
 
-   2. Installing Zbar
-       ```bash
-        sudo apt-get update
-        sudo apt-get install libzbar-dev
+   # Install Dependencies
+
+* Install pigpio
+  
+  ```bash
+  sudo apt-get install libpigpio-dev
+  ```
+
+* Install Qt
+  
+  ```bash
+  sudo apt-get install qtdeclarative5-dev-tools
+  sudo apt-get install libqwt-qt5-dev
+  ```
+
+* Install OpenCV
+  
+  ```bash
+  sudo apt install libopencv-dev
+  ```
+
+* Install ZBar on your system which is used to read barcodes/qr codes
+  
+  ```bash
+  sudo apt-get install libzbar-dev libzbar0
+  ```
        ```
 
 2. Building
